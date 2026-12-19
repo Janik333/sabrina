@@ -1,0 +1,100 @@
+{
+  "_resourceType": "scene",
+  "id": "0b904164-8053-442c-84b9-b47faa90e86a",
+  "_index": 0,
+  "name": "Sabrina",
+  "backgroundId": "6d8f5bfb-59d6-4d8d-94af-1bd4f6f8d6d9",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "TOPDOWN",
+  "colorModeOverride": "none",
+  "paletteIds": [
+    "82c61278-5e41-4692-927f-a20f921471e8",
+    "30c14253-5764-43b8-93d5-401112165ee6",
+    "f48820d1-c660-4172-8467-f0418d34a6fd",
+    "6a23841a-9d6b-4af9-ae82-7ac87ce7f91d",
+    "d8c9aa20-4561-4fa5-b54d-53a337a446c9",
+    "04ca4448-b999-46cf-b6d3-e4dd91de012a",
+    "fcf2b2d7-3f03-44e3-820a-99fac3f871af",
+    "3c3bc0b8-0f4d-4577-935d-5921d96c9533"
+  ],
+  "spritePaletteIds": [
+    "6d3c448b-84d8-4f5d-9861-ee1e8925ad8f",
+    "02953a7a-333f-48bb-a243-cb1e0cd6628d",
+    "3389d850-de64-4564-9be3-870a2ede3ec5",
+    "77295c25-acd5-483e-9e65-9529c58d598d",
+    "",
+    "",
+    "",
+    ""
+  ],
+  "collisions": "",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_1",
+  "x": 60,
+  "y": 30,
+  "script": [
+    {
+      "command": "EVENT_ACTOR_DEACTIVATE",
+      "args": {
+        "actorId": "$self$",
+        "__comment": false
+      },
+      "id": "a8d185ce-e0f3-41e7-abf9-adee2eecfcc6"
+    },
+    {
+      "command": "SLC_EVENT_SET_COLOR",
+      "args": {
+        "startY": 0,
+        "gradient": true,
+        "endY": 80,
+        "r0": 6,
+        "g0": 6,
+        "b0": 6,
+        "r1": 6,
+        "g1": 6,
+        "b1": 31
+      },
+      "id": "f50310e7-00c4-44ab-8fe2-4367a53941c8"
+    },
+    {
+      "command": "SLC_EVENT_SET_COLOR",
+      "args": {
+        "startY": 81,
+        "gradient": false,
+        "endY": 97,
+        "r0": 31,
+        "g0": 31,
+        "b0": 9,
+        "r1": 21,
+        "g1": 21,
+        "b1": 5
+      },
+      "id": "4d4755ee-ae39-461a-a2ea-9367bf27f823"
+    },
+    {
+      "command": "SLC_EVENT_SET_COLOR",
+      "args": {
+        "startY": 98,
+        "gradient": true,
+        "endY": 143,
+        "r0": 8,
+        "g0": 7,
+        "b0": 13,
+        "r1": 4,
+        "g1": 4,
+        "b1": 7
+      },
+      "id": "64833c17-4dec-4c4a-a428-7542da2cde11"
+    },
+    {
+      "command": "SLC_EVENT_ENABLE",
+      "args": {},
+      "id": "e34be6fb-f76a-4bb8-bb4c-802aaabe53a4"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

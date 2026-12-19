@@ -1,0 +1,129 @@
+{
+  "_resourceType": "sprite",
+  "id": "94c66bd9-c213-4f17-92a6-2ce6ff6b6537",
+  "name": "sabrinawrist",
+  "symbol": "sprite_sabrinawrist",
+  "states": [
+    {
+      "id": "433dc7f5-1b6f-4e36-bc02-04a9eb214504",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "2e0ee5fb-a115-412b-b26d-822f6c736932",
+          "frames": [
+            {
+              "id": "dd7b3347-9a32-4001-8d61-0277fd4566f7",
+              "tiles": [
+                {
+                  "id": "c940969c-7930-4783-b452-5c1baddc1313",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "ae7134fa-6d0c-4e05-a0b8-e6991fc2ef44",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "466e44cb-6d9f-4572-92ab-074f67f2968c",
+          "frames": [
+            {
+              "id": "ac66b12c-f468-4aac-9a26-12fdc5f8f4b7",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "80276c65-214e-4300-9cd8-ea1f95d230c2",
+          "frames": [
+            {
+              "id": "7fbc4f9f-eb7e-4d75-92be-f42dbd2b9b4b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "16ce8d9b-d625-49c9-8bbb-fa6f54d663e9",
+          "frames": [
+            {
+              "id": "8b7b83d7-20fe-4eae-922d-0099ad82a782",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "18ccdf4a-b166-4134-8ce2-d27185c86b1d",
+          "frames": [
+            {
+              "id": "581a6bc6-4e2d-49db-bfca-1b02cd9d480c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2d60e114-55e6-43d1-bb3e-5bf5c3c0b376",
+          "frames": [
+            {
+              "id": "b906b8ce-e31c-49e9-b817-be7202e836d1",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7ed0ef54-b881-4366-b296-e20fcfb0b567",
+          "frames": [
+            {
+              "id": "a000a9f3-6e5c-4e1e-b8bf-8c77af6117af",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ce2e86eb-f78b-4deb-90e9-0debb3e99a0f",
+          "frames": [
+            {
+              "id": "1a0f0f15-778c-458d-9554-a94fcf5347a4",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 2,
+  "canvasOriginX": 0,
+  "canvasOriginY": 0,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": -8,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "sabrinawrist.png",
+  "width": 16,
+  "height": 16,
+  "checksum": "fe0259a8192aa3c882e0e08e7b0225ea94cbff07"
+}

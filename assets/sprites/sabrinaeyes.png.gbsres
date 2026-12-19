@@ -1,0 +1,129 @@
+{
+  "_resourceType": "sprite",
+  "id": "ee700af7-03d3-4971-bfd7-e1bb0dd5dc7f",
+  "name": "sabrinaeyes",
+  "symbol": "sprite_sabrinaeyes",
+  "states": [
+    {
+      "id": "8d2c4841-96a0-4acb-bd82-363430d846d9",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "d8d103cf-5810-4602-8bb6-5f507201dbcc",
+          "frames": [
+            {
+              "id": "1b593d47-67b4-42dd-937a-44f12f2c5a1c",
+              "tiles": [
+                {
+                  "id": "9b653d1d-8adf-4221-923d-ba9dec497330",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 1,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "8030b95d-f48b-4f13-a82e-6a39ad0af39a",
+                  "x": 16,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 1,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "6c27f9a4-2fe9-4dec-902e-c2287b14661b",
+          "frames": [
+            {
+              "id": "6acd9e1c-af95-4db8-bb2c-0d2c5adc8ec0",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "57ea3b53-c42a-4d3f-8790-f7d66517e400",
+          "frames": [
+            {
+              "id": "632a232e-9b76-4393-8f0e-810b5c67b55c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6743012d-b54f-40fc-b21f-53b7e5f53d87",
+          "frames": [
+            {
+              "id": "f0218e05-537e-401d-8c24-19a08d21a95d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "cf19d792-d6e3-48ae-9d24-e85b0d54b212",
+          "frames": [
+            {
+              "id": "2d6d7ba5-cfa7-46b2-9607-b6753bfb268a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "247cd76b-c73c-4115-bfc8-73d4157eb7e4",
+          "frames": [
+            {
+              "id": "f0fefc52-a0b0-46a6-80dc-9cbd0fa5c885",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "753c2b8b-6fa7-40a2-b61e-0b74e1830664",
+          "frames": [
+            {
+              "id": "89a0c570-172e-483e-946b-800ed4d19acc",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9eb38f06-1cb0-40f0-b8be-115be23c9ea8",
+          "frames": [
+            {
+              "id": "f24cc489-72c3-4c64-a065-a7e8d1dcb4d8",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 2,
+  "canvasOriginX": 0,
+  "canvasOriginY": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": -8,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "sabrinaeyes.png",
+  "width": 16,
+  "height": 16,
+  "checksum": "63863dbf8ee744d08cbd026efeb6e2f876692879"
+}

@@ -1,0 +1,155 @@
+{
+  "_resourceType": "sprite",
+  "id": "e29371ea-221a-4ee9-bf91-03bec397552b",
+  "name": "sabrinawrist2",
+  "symbol": "sprite_sabrinawrist2",
+  "states": [
+    {
+      "id": "87de6944-19fb-4038-a744-65fafca06045",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "09ab4f90-40c7-471d-ad05-ce366a795862",
+          "frames": [
+            {
+              "id": "60514f03-6609-4454-ba58-ce354e916c23",
+              "tiles": [
+                {
+                  "id": "d0c727c1-0640-4795-b425-a98404068660",
+                  "x": -2,
+                  "y": 17,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "palette": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "objPalette": "OBP0",
+                  "paletteIndex": 0,
+                  "priority": false
+                },
+                {
+                  "id": "1d6f0bb8-1af1-45e1-b410-eaa521d6612e",
+                  "x": -2,
+                  "y": 1,
+                  "sliceX": 0,
+                  "sliceY": 16,
+                  "palette": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "objPalette": "OBP0",
+                  "paletteIndex": 0,
+                  "priority": false
+                },
+                {
+                  "id": "208ea8f5-a3b5-4352-8385-b6baab17a6f8",
+                  "x": 6,
+                  "y": 17,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "palette": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "objPalette": "OBP0",
+                  "paletteIndex": 0,
+                  "priority": false
+                },
+                {
+                  "id": "6bc9f2fc-4832-4469-bd07-ac7aee5424c8",
+                  "x": 6,
+                  "y": 1,
+                  "sliceX": 8,
+                  "sliceY": 16,
+                  "palette": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "objPalette": "OBP0",
+                  "paletteIndex": 0,
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "aeca2b61-29f0-463a-ac54-51b73f0c4ed2",
+          "frames": [
+            {
+              "id": "b429d036-cad3-4943-8fc2-7fac0113ede8",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "54a4aeff-3406-4da6-8557-6b653d0fead1",
+          "frames": [
+            {
+              "id": "d0b42e8c-d09e-44b9-8c04-e4e12f36fb8d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b66f6023-8b79-4be1-b1ec-22280b6820d0",
+          "frames": [
+            {
+              "id": "10d13d48-0d62-4f8f-bfe9-c8d1102a0729",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ec224e7b-c68f-49e3-86db-d22459001c31",
+          "frames": [
+            {
+              "id": "f8ee94ba-373d-4112-960f-ad144e74cd88",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4b0d7643-500c-4745-bd97-9219eda60d85",
+          "frames": [
+            {
+              "id": "45b8392d-f133-4daa-8327-5b6d761c7f3d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "22538d7d-b94c-4294-af8f-532fe4b52783",
+          "frames": [
+            {
+              "id": "77427720-d1a7-4580-9f0a-85d6330b56ed",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "076ff234-c01b-48ea-bc89-f10a9401eb20",
+          "frames": [
+            {
+              "id": "e59fce03-0229-4f29-b554-0ebcb4a8eae1",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 4,
+  "canvasOriginX": 0,
+  "canvasOriginY": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": -8,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "sabrinawrist2.png",
+  "width": 16,
+  "height": 32,
+  "checksum": "6e5aef630a0a1818aeef65e53392eb183c7eec88"
+}

@@ -1,0 +1,129 @@
+{
+  "_resourceType": "sprite",
+  "id": "e0b19028-7a00-46f2-aa97-083fa6943aaf",
+  "name": "sabrinatitty",
+  "symbol": "sprite_sabrinatitty",
+  "states": [
+    {
+      "id": "c57e5652-edb8-4628-aedd-d5e513ab7729",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "91b354bb-7bf0-4c56-996d-fed3bdda2e52",
+          "frames": [
+            {
+              "id": "69cf03d6-d264-4733-aecf-22a69064f889",
+              "tiles": [
+                {
+                  "id": "666ef79a-fb83-4f81-9c12-066bcacb8cfd",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "76528e46-026c-4261-860b-376df3dd9e2e",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2fbe39c9-2e19-4259-9d6a-b7edef121717",
+          "frames": [
+            {
+              "id": "1d8d806a-d083-409d-b618-68a53dd87dac",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "070b6047-4c47-4597-82ae-1b0c7465db8f",
+          "frames": [
+            {
+              "id": "20208d57-74ab-4a77-9640-7615c9a0eaef",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6b8dd5ce-4b86-45cb-b958-17a6504f2a9f",
+          "frames": [
+            {
+              "id": "d4205fd7-6348-4ba7-8c78-0d4a18605330",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3e5f2151-4e87-48ef-96b8-ecf617411b3f",
+          "frames": [
+            {
+              "id": "65d1e24f-2da6-401c-adcb-73b4bda0cc73",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "cb574f39-ba19-4950-8ff3-c7d7d77c5195",
+          "frames": [
+            {
+              "id": "2da43a36-fd01-457d-8322-e3c08c19b9a6",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f25be0de-0717-41ef-85b5-f2b1123d7a35",
+          "frames": [
+            {
+              "id": "e3efd603-0847-4d93-9436-d726dc2a91dc",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e496ac87-8bb1-4b8d-8c50-73c711685ec8",
+          "frames": [
+            {
+              "id": "8942a75e-4c68-48ac-a3f4-4a2c08818bfc",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 2,
+  "canvasOriginX": 0,
+  "canvasOriginY": 0,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": -8,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "sabrinatitty.png",
+  "width": 16,
+  "height": 16,
+  "checksum": "26cb3b169716120ef7aa8543ad5a67c25533c493"
+}

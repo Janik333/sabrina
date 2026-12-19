@@ -1,0 +1,129 @@
+{
+  "_resourceType": "sprite",
+  "id": "773ace30-43bf-4b98-be7a-f6b2bc7b18d0",
+  "name": "sabrinacollar",
+  "symbol": "sprite_sabrinacollar",
+  "states": [
+    {
+      "id": "e6e3a9bb-dd69-4c58-b8e0-2e7e81d41f2a",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "6818c161-fc2f-42c4-bb99-6ce767253cdf",
+          "frames": [
+            {
+              "id": "e7fa0268-2d44-429f-945d-2234466c71f1",
+              "tiles": [
+                {
+                  "id": "5bd0eb16-09f3-4e1a-942b-abed90c0a87c",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "54e5cf19-0860-4294-89eb-cd3715f3e41e",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "a156e809-1d37-4aa9-8abe-f9e2bdf379b7",
+          "frames": [
+            {
+              "id": "2d13a13d-a26f-4c8c-bcd0-5e6902f8d72b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d7b2ee02-661b-4a3d-a098-9d0af7f17c8a",
+          "frames": [
+            {
+              "id": "930f5b54-2520-413c-b0f5-add6848e6618",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9c283b8a-27a0-4941-80ad-3556d11352fc",
+          "frames": [
+            {
+              "id": "2c4b8dda-f235-437f-9d2c-d2e8aa533c9b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f056233b-b08d-43fe-921c-bd925a549c0e",
+          "frames": [
+            {
+              "id": "a5880bab-b3c7-499a-9f88-3cd85265c373",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a1cb0fdb-e467-4ee6-9f6d-5ead3b266f25",
+          "frames": [
+            {
+              "id": "6b38522f-62f7-4abb-a515-1c75f9b598e5",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "657f7c33-9096-4121-bb77-b8f81f232f7c",
+          "frames": [
+            {
+              "id": "afcfb19a-646b-4280-9c0b-ce0220594c71",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f5c1c45a-75b4-40ca-b51e-ec15e9552ff0",
+          "frames": [
+            {
+              "id": "6845253a-8383-4f02-9979-55fa7d549413",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 2,
+  "canvasOriginX": 0,
+  "canvasOriginY": 0,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": -8,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "sabrinacollar.png",
+  "width": 16,
+  "height": 16,
+  "checksum": "515d211d7d410bfd2f2f5ee7b10a17594b3fb9a7"
+}

@@ -1,0 +1,65 @@
+{
+  "_resourceType": "engineFieldValues",
+  "engineFieldValues": [
+    {
+      "id": "fade_style",
+      "value": 0
+    },
+    {
+      "id": "FEAT_PLATFORM_COYOTE_TIME",
+      "value": 0
+    },
+    {
+      "id": "FEAT_PLATFORM_DROP_THROUGH",
+      "value": 0
+    },
+    {
+      "id": "SHOOTER_MOVEMENT_TYPE",
+      "value": "MOVEMENT_TYPE_LOCK_PERPENDICULAR"
+    },
+    {
+      "id": "SHOOTER_TRIGGER_ACTIVATION",
+      "value": "ON_PLAYER_COLLISION"
+    },
+    {
+      "id": "SHOOTER_WALL_COLLISION_GROUP",
+      "value": "COLLISION_GROUP_NONE"
+    },
+    {
+      "id": "SLC_COLOR",
+      "value": "0"
+    },
+    {
+      "id": "SLC_BG_PALETTE_1",
+      "value": 0
+    },
+    {
+      "id": "SLC_BG_PALETTE_2",
+      "value": 0
+    },
+    {
+      "id": "SLC_BG_PALETTE_3",
+      "value": 0
+    },
+    {
+      "id": "SLC_BG_PALETTE_4",
+      "value": 0
+    },
+    {
+      "id": "SLC_BG_PALETTE_5",
+      "value": 1
+    },
+    {
+      "id": "SLC_BG_PALETTE_6",
+      "value": 1
+    },
+    {
+      "id": "SLC_BG_PALETTE_7",
+      "value": 1
+    },
+    {
+      "id": "SLC_BG_PALETTE_8",
+      "value": 1
+    }
+  ]
+}
