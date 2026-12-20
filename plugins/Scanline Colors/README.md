@@ -2,6 +2,14 @@
 
 A GB Studio (4.3+) engine plugin for Game Boy Color that changes palette colors part-way down the screen: smooth vertical gradients or hard color changes at any scanline.
 
+<img src="Scanline%20Colors/screenshots/before.png" width="360"/><img src="Scanline%20Colors/screenshots/after.png" width="360"/>
+
+## How to use
+
+- Copy the `Scanline Colors` folder into your projects `plugins` folder
+- Use the Event `Set Scanline Color` to ... set up... the scanline color
+- Use the Event `Enable Scanline Colors` to enable what you just set up
+
 ## Events
 
 - **Set Scanline Color**: from screen line *Start Y* (0-143), either fade from the *From* color to the *To* color by *End Y* (Gradient ticked), or switch to the *From* color in one go (Gradient unticked). The color is held until the next change. Setting the same Start Y again replaces that change. Up to 16 changes at once; once all 16 are in use, further Set events are ignored until you Clear some.
@@ -16,19 +24,16 @@ In **Project Settings > Scanline Colors** choose:
 - **Palette color to change**: Color 1 (Lightest) to Color 4 (Darkest). Sprites have no Color 3 in GB Studio, so with Color 3 only background palettes change.
 - **Background palette 1-8** and **Sprite palette 1-8**: which palettes are changed (default: background 1-4).
 
-These are fixed when the game is built, which keeps the scanline interrupt as fast as possible, which also allows for more gradents. They apply to the whole game.
+These were are part of project settings rather than the events for better performance, and more functionality.
+
+## Motivations
+
+- I just wanted to create full screen gameboy color art, using a gradient for the sky, with a different gradient for the sea of one full screen image.
 
 ## Limits
 
-- Color changes are at least 2 scanlines apart (at most 72 per frame); closer changes are merged.
-- Every extra palette ticked in Project Settings adds CPU time to each color change.
-- Above the first change the screen uses its From color.
+- Performance can be bad, this is intended for art/cutscenes/lesser interactive moments rather than gameplay. The more color changing happening the worse the performance, so use it very lightly in gameplay segments, if at all.
 
-## Compatibility
-
-Requires GB Studio 4.3 (engine 4.3.0-e1).
-
-This plugin replaces GB Studio's `src/core/interrupts.c` with a copy of the 4.3 version that steps aside while the effect is on. **While the effect is enabled**, features that use the scanline interrupt don't work in that scene: parallax scrolling, the cut-off for dialogue/menus drawn over the scene, Logo scene splits, and other scanline plugins. With the effect off they work as normal. Other plugins that also replace `interrupts.c` can't be used together with this one.
 
 ## Credits
 

@@ -6,3 +6,6 @@ cache/
 *.icloud
 
 user_settings.gbsres
+
+# macOS folder settings
+.DS_Store
